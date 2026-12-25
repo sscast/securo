@@ -664,7 +664,7 @@ async def propose_create_budget(
     description=_PROPOSAL_PREFACE
     + (
         "Build a preview for changing the amount of an existing budget "
-        "(e.g. 'raise my groceries budget to R$1,500'). Call list_budgets "
+        "(e.g. 'raise my groceries budget to 1,500'). Call list_budgets "
         "first to find the budget_id. For a recurring budget the new amount "
         "covers every month that budget applies to, the same as editing it "
         "on the budgets page. Returns the current amount alongside the new "
@@ -811,7 +811,7 @@ def _budget_target(budget: Budget, category_name: str | None) -> dict[str, Any]:
     description=_PROPOSAL_PREFACE
     + (
         "Build a preview for adding a one-off transaction (e.g. 'add a "
-        "R$50 lunch today'). Validates the account/category exist; "
+        "50 lunch today'). Validates the account/category exist; "
         "leaves currency to the account's default when not provided.\n\n"
         "Group splits: pass `group_id` + `splits` to attach a Splitwise-"
         "style breakdown. `splits.share_type='equal'` divides the amount "
@@ -1119,7 +1119,7 @@ async def propose_create_transaction(
     description=_PROPOSAL_PREFACE
     + (
         "Build a preview for adding a recurring transaction / subscription "
-        "(e.g. 'Netflix R$55 every month on the 10th'). Frequency is one "
+        "(e.g. 'Netflix 55 every month on the 10th'). Frequency is one "
         "of weekly/biweekly/monthly/quarterly/semiannual/yearly. For monthly, "
         "quarterly, or semiannual use day_of_month (1-31). Pass "
         "`category_lines` instead of `category_id` for a bill split across "
@@ -1276,7 +1276,7 @@ async def propose_create_recurring_transaction(
     description=_PROPOSAL_PREFACE
     + (
         "Build a preview for editing an existing recurring transaction "
-        "(e.g. 'update my salary to R$8,000', 'change Netflix to R$60'). "
+        "(e.g. 'update my salary to 8,000', 'change Netflix to 60'). "
         "Pass the recurring_id and only the fields you want to change. "
         "Returns the current values alongside the proposed changes so the "
         "user can compare before confirming."
@@ -1792,7 +1792,7 @@ async def propose_run_routine(
     description=_PROPOSAL_PREFACE
     + (
         "Build a preview for creating a savings/financial goal (e.g. "
-        "'set a R$10k goal for travel')."
+        "'set a 10k goal for travel')."
     ),
     parameters={
         "type": "object",
@@ -1878,7 +1878,7 @@ _GOAL_STATUSES = ["active", "completed", "paused", "archived"]
     description=_PROPOSAL_PREFACE
     + (
         "Build a preview for editing an existing goal (e.g. 'I have saved "
-        "R$3,000 for the trip now', 'move the deadline to December', "
+        "3,000 for the trip now', 'move the deadline to December', "
         "'pause my car goal'). Call list_goals first to find the goal_id, "
         "then pass only the fields that change. `current_amount` is the "
         "progress of a manual goal; a goal that tracks an account, asset or "

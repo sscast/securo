@@ -272,3 +272,4 @@ async def test_mcp_distinguishes_cleared_limit_from_rounded_zero(
     assert item["actual_amount"] == 180
     assert item["budget_amount"] == expected_budget
     assert item["remaining"] == expected_remaining
+    assert item["currency"] == "USD"

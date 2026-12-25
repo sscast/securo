@@ -384,6 +384,7 @@ async def test_budget_remaining(
         budget_amount=Decimal(budget) if budget is not None else None,
         budget_cleared=budget == "0",
         actual_amount=Decimal(spent),
+        currency="USD",
     )
     monkeypatch.setattr(budget_service, "get_budget_vs_actual", AsyncMock(return_value=[row]))
 
@@ -392,7 +393,7 @@ async def test_budget_remaining(
     (item,) = result["items"]
     assert item["category_id"] == str(row.category_id)
     assert item["category_name"] == row.category_name
-    assert item["currency"] is None
+    assert item["currency"] == "USD"
     assert item["remaining"] == remaining
     assert item["actual_amount"] == float(spent)
     assert item["budget_amount"] == expected_budget

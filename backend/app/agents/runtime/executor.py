@@ -206,7 +206,7 @@ _RUNTIME_GUARDRAIL = (
     "{\n"
     '  "type": "line",            // line | bar | area | breakdown\n'
     '  "title": "Income vs expenses (last 6 months)",\n'
-    '  "currency": "BRL",         // optional, formats Y axis as money\n'
+    '  "currency": "<ISO code>",  // optional, use the user\'s currency to format Y axis\n'
     '  "data": [\n'
     '    {"x": "Jan", "income": 3200, "expense": 2100},\n'
     '    {"x": "Feb", "income": 3400, "expense": 2300}\n'

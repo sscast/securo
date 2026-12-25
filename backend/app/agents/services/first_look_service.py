@@ -147,7 +147,7 @@ Write in the language "{language}", plain text, short paragraphs, no headings, n
 3. If investments are listed, comment on them in one or two sentences: how the money is spread across types and whether it is concentrated in one. Never tell them to buy or sell anything. Then, if the offers include the investments bulletin, ask about it the same way: when, and what it would cover.
    If no investments or assets are listed instead, ask whether they have any (investments, a home, a car) and say that adding them in Assets completes their net worth.
 The summaries would arrive in their notifications. Links to the pages you mention appear under your message by themselves: never mention buttons, links, cards or the app's screens.
-Quote numbers exactly as given, never invent one. Write amounts as money is written in that language (for example $4,200 or R$ 4.200,00), dates and times as a person would say them (for example September to December, Monday at 9). Do not use em dashes.
+Quote numbers exactly as given, never invent one. Write amounts as money is written in that language using the given currency, dates and times as a person would say them (for example September to December, Monday at 9). Do not use em dashes.
 Offers: {offers}
 Facts: {facts}"""
 
